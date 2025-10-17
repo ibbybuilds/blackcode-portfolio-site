@@ -1,0 +1,59 @@
+{
+  "sections": {
+    "legal": "Rechtliches",
+    "support": "Support",
+    "company": "Unternehmen"
+  },
+  "links": {
+    "privacyPolicy": "Datenschutzerklärung",
+    "dataProtection": "Datenschutz",
+    "contractualTerms": "Vertragsbedingungen",
+    "customerSupport": "Kundensupport",
+    "consultingServices": "Beratungsdienstleistungen",
+    "aboutUs": "Über uns",
+    "contact": "Kontakt"
+  },
+  "content": {
+    "privacyPolicy": [
+      "Bei b/ackcode SA hat der Schutz Ihrer personenbezogenen Daten höchste Priorität. Diese Datenschutzerklärung erläutert, wie wir Ihre Daten bei der Nutzung unserer Dienstleistungen erfassen, verwenden und schützen. Wir erheben wesentliche personenbezogene Informationen wie Namen, E-Mail-Adresse und geschäftliche Kontaktdaten ausschließlich zum Zweck der Bereitstellung und Verbesserung unserer Software-Dienstleistungen. Zusätzlich erfassen wir automatisch technische Daten wie IP-Adressen, Browser-Typen und Zugriffszeitstempel, um die Funktionalität und Sicherheit des Dienstes zu gewährleisten.",
+      "Alle Daten werden auf sicheren Servern in der Schweiz gespeichert und unterliegen dem Schweizer Bundesgesetz über den Datenschutz (DSG). Wir implementieren robuste Sicherheitsmaßnahmen, einschließlich Verschlüsselungsprotokolle und regelmäßige Sicherheitsaudits, um Ihre Informationen vor unbefugtem Zugriff oder Offenlegung zu schützen. b/ackcode SA gibt Ihre personenbezogenen Daten nicht ohne Ihre ausdrückliche Einwilligung an Dritte weiter, es sei denn, dies ist gesetzlich vorgeschrieben.",
+      "Sie haben spezifische Rechte bezüglich Ihrer personenbezogenen Daten, einschließlich des Rechts auf Zugang, Berichtigung oder Löschung Ihrer Informationen. Sie können auch eine Kopie Ihrer Daten in einem übertragbaren Format anfordern. Für datenbezogene Anfragen wenden Sie sich bitte an unseren Datenschutzbeauftragten. Wir speichern Ihre Daten nur so lange, wie es für die Erfüllung unserer Dienstleistungen und gesetzlichen Verpflichtungen erforderlich ist, wobei Projektdaten gemäß Schweizer Vorschriften in der Regel 10 Jahre lang archiviert werden."
+    ],
+    "dataProtection": [
+      "b/ackcode SA übernimmt die volle Verantwortung für die Einhaltung des Datenschutzes. Unsere Datenverarbeitungsaktivitäten folgen strengen Grundsätzen der Rechtmäßigkeit, Transparenz und Zweckbindung. Wir verarbeiten personenbezogene Daten nur in dem Umfang, der für die Bereitstellung unserer Software-Entwicklungs- und Beratungsdienstleistungen erforderlich ist, wobei die Grundsätze der Datenminimierung und Speicherbegrenzung konsequent eingehalten werden.",
+      "Wir implementieren umfassende technische und organisatorische Maßnahmen zur Gewährleistung der Datensicherheit. Dazu gehören SSL/TLS-Verschlüsselung für die Datenübertragung, robuster Firewall-Schutz, regelmäßige Datensicherungen und strenge Zugriffskontrollen. Unsere Mitarbeiter durchlaufen regelmäßige Datenschutzschulungen und sind zur Vertraulichkeit verpflichtet. Die Datenverarbeitung findet hauptsächlich in der Schweiz statt, wobei Übermittlungen in die EU/den EWR unter angemessenen Schutzmaßnahmen erfolgen. b/ackcode SA überträgt keine personenbezogenen Daten in Länder ohne angemessenes Datenschutzniveau."
+    ],
+    "contractualTerms": [
+      "Diese Allgemeinen Geschäftsbedingungen regeln alle von b/ackcode SA erbrachten Dienstleistungen. Unser Leistungsangebot umfasst individuelle Softwareentwicklung, Wartung und Support, Beratungsdienstleistungen und Projektmanagement. Alle Preise werden in Schweizer Franken (CHF) angegeben und können sich ändern, sofern nicht schriftlich anders vereinbart. Die Zahlungsbedingungen erfordern eine Begleichung innerhalb von 30 Tagen ab Rechnungsdatum, bei verspäteter Zahlung werden Zinsen in Höhe von 5% pro Jahr berechnet.",
+      "Die Rechte am geistigen Eigentum für individuell entwickelte Software gehen nach vollständiger Bezahlung an den Kunden über, während bereits bestehendes geistiges Eigentum bei b/ackcode SA verbleibt. Lizenzen für Software von Drittanbietern werden separat verwaltet und unterliegen deren spezifischen Bedingungen. Wir gewähren eine 12-monatige Garantie für Mängel an unseren gelieferten Softwarelösungen, wobei unsere Haftung auf den Gesamtvertragswert beschränkt ist, soweit dies nicht gesetzlich untersagt ist. b/ackcode SA unterhält eine Berufshaftpflichtversicherung zur Deckung potenzieller Ansprüche.",
+      "Alle Kundeninformationen und Projektdetails werden streng vertraulich behandelt. Beide Parteien verpflichten sich, Geschäftsgeheimnisse und vertrauliche Informationen während und nach der Vertragslaufzeit zu schützen. Unsere Dienstleistungen unterliegen ausschließlich schweizerischem Recht. Alternative Streitbeilegung durch Schiedsverfahren kann im gegenseitigen Einvernehmen vereinbart werden.",
+      "Unser Engagement für Qualität und Professionalität erstreckt sich auf jeden Aspekt unserer Dienstleistungserbringung. Wir pflegen klare Kommunikationskanäle und liefern regelmäßige Projekt-Updates, um Transparenz und Kundenzufriedenheit sicherzustellen. Änderungen dieser Bedingungen müssen von beiden Parteien schriftlich vereinbart werden."
+    ]
+  },
+  "contact": {
+    "inquiries": {
+      "email": "inquiries@blackcode.ch",
+      "description": "Für allgemeine Fragen und Informationen über unsere Dienstleistungen und unser Unternehmen."
+    },
+    "sales": {
+      "email": "sales@blackcode.ch",
+      "description": "Kontaktieren Sie unser Verkaufsteam für Angebote, Preisdetails und Geschäftsmöglichkeiten."
+    },
+    "contact": {
+      "email": "contact@blackcode.ch",
+      "description": "Für Geschäftspartnerschaften, Medienanfragen und geschäftliche Korrespondenz."
+    },
+    "hello": {
+      "email": "hello@blackcode.ch",
+      "description": "Senden Sie uns eine freundliche Nachricht oder kontaktieren Sie uns bezüglich möglicher Zusammenarbeit."
+    },
+    "info": {
+      "email": "info@blackcode.ch",
+      "description": "Für Unternehmensinformationen, Dokumentationsanfragen und allgemeine Anfragen."
+    },
+    "support": {
+      "email": "support@blackcode.ch",
+      "description": "Technische Unterstützung und Kundensupport für unsere Produkte und Dienstleistungen."
+    }
+  }
+}

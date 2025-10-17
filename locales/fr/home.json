@@ -1,0 +1,76 @@
+{
+  "hero": {},
+  "about": {
+    "title": {
+      "first-line": "Atelier",
+      "second-line": "logiciel",
+      "third-line": "suisse",
+      "fourth-line": "exclusif"
+    },
+    "description": {
+      "desktop": {
+        "first-paragraph": "Nous créons des logiciels sur mesure qui incarnent l'essence de votre marque. Notre équipe d'experts allie technologie de pointe et design raffiné, créant des expériences digitales qui captivent votre clientèle exigeante.",
+        "second-paragraph": "Élevez votre marque avec les solutions innovantes de blackcode. Nous comprenons le luxe, nous excellons dans l'excellence, l'artisanat méticuleux et les interfaces intuitives.",
+        "third-paragraph": "De la Suisse au monde entier, nous concevons des logiciels pour les marques les plus prestigieuses. Associez-vous à nous et entrez dans un univers où le luxe rencontre l'innovation digitale, et où le potentiel de votre marque est illimité."
+      },
+      "mobile": {
+        "first-paragraph": "Nous créons des logiciels sur mesure qui incarnent l'essence de votre marque. Notre équipe d'experts allie technologie de pointe et design raffiné, créant des expériences digitales qui captivent votre clientèle exigeante.",
+        "second-paragraph": "De la Suisse au monde entier, nous concevons des logiciels pour les marques les plus prestigieuses. Associez-vous à nous et entrez dans un univers où le luxe rencontre l'innovation digitale, et où le potentiel de votre marque est illimité."
+      }
+    }
+  },
+  "location": {
+    "title": {
+      "first-line": "Présence",
+      "second-line": "Globale"
+    },
+    "locations": {
+      "renens": {
+        "city": "Renens",
+        "country": "Suisse"
+      },
+      "dhaka": {
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "noviSad": {
+        "city": "Novi Sad",
+        "country": "Serbie"
+      },
+      "jakarta": {
+        "city": "Jakarta",
+        "country": "Indonésie"
+      },
+      "neuchantel": {
+        "city": "Neuchâtel",
+        "country": "Suisse"
+      }
+    }
+  },
+  "portfolio": {
+    "title": {
+      "first-line": "Clients",
+      "second-line": "Premium"
+    }
+  },
+  "configuratorCallout": {
+    "subtitle": "Notre Produit Phare",
+    "title": "Configurateur",
+    "description": "Rehaussez votre présence numérique grâce à un configurateur qui incarne toute l’art et le raffinement des montres les plus emblématiques. Profitez d’une intégration fluide, d’un réalisme 3D saisissant et d’une personnalisation sans limite—le tout en temps réel.",
+    "button-text": "En Savoir Plus"
+  },
+  "technologies": {
+    "title": {
+      "first-line": "Next-Gen",
+      "second-line": {
+        "first-word": "Technology",
+        "second-word": "Solutions",
+        "third-word": "System",
+        "fourth-word": "Innovation"
+      }
+    }
+  },
+  "contact": {
+    "button-text": "Dites Bonjour"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "hero": {},
+  "about": {
+    "title": {
+      "first-line": "Swiss",
+      "second-line": "Boutique",
+      "third-line": "Software",
+      "fourth-line": "Agency"
+    },
+    "description": {
+      "desktop": {
+        "first-paragraph": "We craft bespoke software that embodies your brand's essence. Our expert team blends cutting-edge tech with refined design, creating digital experiences that captivate your discerning clientele.",
+        "second-paragraph": "Elevate your brand with blackcode's innovative solutions. We understand luxury, we trade in excellence, meticulous craftsmanship and intuitive interfaces.",
+        "third-paragraph": "From Switzerland to the world, we're designing software for the most prestigious brands. Partner with us and step into a universe where luxury meets digital innovation, and your brand's potential is limitless."
+      },
+      "mobile": {
+        "first-paragraph": "We craft bespoke software that embodies your brand's essence. Our expert team blends cutting-edge tech with refined design, creating digital experiences that captivate your discerning clientele. ",
+        "second-paragraph": "From Switzerland to the world, we're designing software for the most prestigious brands. Partner with us and step into a universe where luxury meets digital innovation, and your brand's potential is limitless."
+      }
+    }
+  },
+  "location": {
+    "title": {
+      "first-line": "Global",
+      "second-line": "Presence"
+    },
+    "locations": {
+      "renens": {
+        "city": "Renens",
+        "country": "Switzerland"
+      },
+      "dhaka": {
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "noviSad": {
+        "city": "Novi Sad",
+        "country": "Serbia"
+      },
+      "jakarta": {
+        "city": "Jakarta",
+        "country": "Indonesia"
+      },
+      "neuchantel": {
+        "city": "Neuchantel",
+        "country": "Switzerland"
+      }
+    }
+  },
+  "portfolio": {
+    "title": {
+      "first-line": "Premium",
+      "second-line": "Clients"
+    }
+  },
+  "configuratorCallout": {
+    "subtitle": "Our Flagship",
+    "title": "Configurator",
+    "description": "Elevate your digital presence with a configurator that embodies the artistry and refinement of the world’s most iconic timepieces. Experience seamless integration, true-to-life 3D craftsmanship, and boundless customization—all delivered in real time.",
+    "button-text": "Learn More"
+  },
+  "technologies": {
+    "title": {
+      "first-line": "Next-Gen",
+      "second-line": {
+        "first-word": "Technology",
+        "second-word": "Solutions",
+        "third-word": "System",
+        "fourth-word": "Innovation"
+      }
+    }
+  },
+  "contact": {
+    "button-text": "Say Hi"
+  }
+}

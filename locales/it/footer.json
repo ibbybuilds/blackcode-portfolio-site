@@ -1,0 +1,59 @@
+{
+  "sections": {
+    "legal": "Legale",
+    "support": "Supporto",
+    "company": "Azienda"
+  },
+  "links": {
+    "privacyPolicy": "Informativa sulla privacy",
+    "dataProtection": "Protezione dei dati",
+    "contractualTerms": "Termini contrattuali",
+    "customerSupport": "Supporto clienti",
+    "consultingServices": "Servizi di consulenza",
+    "aboutUs": "Chi siamo",
+    "contact": "Contatti"
+  },
+  "content": {
+    "privacyPolicy": [
+      "In b/ackcode SA, la protezione dei vostri dati personali è la nostra priorità. Questa informativa sulla privacy descrive come raccogliamo, utilizziamo e proteggiamo i vostri dati quando utilizzate i nostri servizi. Raccogliamo informazioni personali essenziali, inclusi nome, indirizzo email e dettagli di contatto aziendali, esclusivamente allo scopo di fornire e migliorare i nostri servizi software. Inoltre, raccogliamo automaticamente dati tecnici come indirizzi IP, tipi di browser e timestamp di accesso per garantire la funzionalità e la sicurezza del servizio.",
+      "Tutti i dati sono archiviati su server sicuri situati in Svizzera, in conformità con la Legge federale sulla protezione dei dati (LPD). Implementiamo robuste misure di sicurezza, inclusi protocolli di crittografia e audit di sicurezza regolari, per proteggere le vostre informazioni da accessi o divulgazioni non autorizzati. b/ackcode SA non condivide i vostri dati personali con terze parti senza il vostro esplicito consenso, salvo quando richiesto dalla legge.",
+      "Mantenete diritti specifici riguardo ai vostri dati personali, incluso il diritto di accesso, correzione o richiesta di cancellazione delle vostre informazioni. Potete anche richiedere una copia dei vostri dati in formato portabile. Per qualsiasi richiesta relativa ai dati, contattate il nostro responsabile della protezione dei dati. Conserviamo i vostri dati solo per il tempo necessario all'adempimento dei nostri servizi e degli obblighi legali, archiviando tipicamente i dati dei progetti per 10 anni secondo le normative svizzere."
+    ],
+    "dataProtection": [
+      "b/ackcode SA si assume la piena responsabilità della conformità alla protezione dei dati. Le nostre attività di elaborazione dei dati seguono rigorosi principi di legalità, trasparenza e limitazione delle finalità. Elaboriamo i dati personali solo nella misura necessaria per fornire i nostri servizi di sviluppo software e consulenza, assicurando costantemente il rispetto dei principi di minimizzazione dei dati e limitazione della conservazione.",
+      "Implementiamo misure tecniche e organizzative complete per garantire la sicurezza dei dati. Queste includono la crittografia SSL/TLS per la trasmissione dei dati, robusta protezione firewall, backup regolari e controlli di accesso rigorosi. I nostri dipendenti seguono regolarmente formazioni sulla protezione dei dati e sono vincolati da obblighi di riservatezza. L'elaborazione dei dati avviene principalmente in Svizzera, con eventuali trasferimenti verso l'UE/SEE condotti con garanzie appropriate. b/ackcode SA non trasferisce dati personali a paesi privi di adeguati standard di protezione dei dati."
+    ],
+    "contractualTerms": [
+      "Questi Termini e Condizioni Generali regolano tutti i servizi forniti da b/ackcode SA. I nostri servizi comprendono sviluppo software personalizzato, manutenzione e supporto, servizi di consulenza e gestione progetti. Tutti i prezzi sono quotati in Franchi Svizzeri (CHF) e sono soggetti a modifiche se non specificamente concordato per iscritto. I termini di pagamento richiedono il saldo entro 30 giorni dalla data della fattura, con interessi di mora del 5% annuo.",
+      "I diritti di proprietà intellettuale per il software sviluppato su misura vengono trasferiti al cliente dopo il pagamento completo, mentre la proprietà intellettuale preesistente rimane di b/ackcode SA. Le licenze software di terze parti sono gestite separatamente e soggette ai loro termini specifici. Forniamo una garanzia di 12 mesi per difetti nelle nostre soluzioni software consegnate, con la nostra responsabilità limitata al valore totale del contratto salvo dove vietato dalla legge. b/ackcode SA mantiene un'assicurazione di responsabilità professionale per coprire potenziali reclami.",
+      "Tutte le informazioni dei clienti e i dettagli dei progetti sono trattati con stretta riservatezza. Entrambe le parti concordano di proteggere i segreti commerciali e le informazioni riservate durante e dopo il periodo contrattuale. I nostri servizi sono esclusivamente regolati dalla legge svizzera. La risoluzione alternativa delle controversie tramite arbitrato può essere organizzata di comune accordo.",
+      "Il nostro impegno per la qualità e la professionalità si estende a ogni aspetto della nostra erogazione di servizi. Manteniamo canali di comunicazione chiari e forniamo aggiornamenti regolari sui progetti per garantire trasparenza e soddisfazione del cliente. Qualsiasi modifica a questi termini deve essere concordata per iscritto da entrambe le parti."
+    ]
+  },
+  "contact": {
+    "inquiries": {
+      "email": "inquiries@blackcode.ch",
+      "description": "Per domande generali e informazioni sui nostri servizi e la nostra azienda."
+    },
+    "sales": {
+      "email": "sales@blackcode.ch",
+      "description": "Contatta il nostro team commerciale per preventivi, dettagli sui prezzi e opportunità di business."
+    },
+    "contact": {
+      "email": "contact@blackcode.ch",
+      "description": "Per partnership commerciali, richieste dai media e corrispondenza aziendale."
+    },
+    "hello": {
+      "email": "hello@blackcode.ch",
+      "description": "Inviaci un messaggio amichevole o contattaci per possibili collaborazioni."
+    },
+    "info": {
+      "email": "info@blackcode.ch",
+      "description": "Per informazioni aziendali, richieste di documentazione e domande generali."
+    },
+    "support": {
+      "email": "support@blackcode.ch",
+      "description": "Assistenza tecnica e supporto clienti per i nostri prodotti e servizi."
+    }
+  }
+}

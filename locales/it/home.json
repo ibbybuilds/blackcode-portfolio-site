@@ -1,0 +1,76 @@
+{
+  "hero": {},
+  "about": {
+    "title": {
+      "first-line": "Studio",
+      "second-line": "svizzero",
+      "third-line": "software",
+      "fourth-line": "esclusivo"
+    },
+    "description": {
+      "desktop": {
+        "first-paragraph": "Realizziamo software su misura che incarna l'essenza del tuo brand. Il nostro team di esperti unisce tecnologia all'avanguardia e design raffinato, creando esperienze digitali che catturano la tua clientela più esigente.",
+        "second-paragraph": "Eleva il tuo brand con le soluzioni innovative di blackcode. Comprendiamo il lusso, commerciamo in eccellenza, lavorazione meticolosa e interfacce intuitive.",
+        "third-paragraph": "Dalla Svizzera al mondo, progettiamo software per i brand più prestigiosi. Collabora con noi ed entra in un universo dove il lusso incontra l'innovazione digitale, e il potenziale del tuo brand è illimitato."
+      },
+      "mobile": {
+        "first-paragraph": "Realizziamo software su misura che incarna l'essenza del tuo brand. Il nostro team di esperti unisce tecnologia all'avanguardia e design raffinato, creando esperienze digitali che catturano la tua clientela più esigente.",
+        "second-paragraph": "Dalla Svizzera al mondo, progettiamo software per i brand più prestigiosi. Collabora con noi ed entra in un universo dove il lusso incontra l'innovazione digitale, e il potenzial del tuo brand è illimitato."
+      }
+    }
+  },
+  "location": {
+    "title": {
+      "first-line": "Presenza",
+      "second-line": "Globale"
+    },
+    "locations": {
+      "renens": {
+        "city": "Renens",
+        "country": "Svizzera"
+      },
+      "dhaka": {
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "noviSad": {
+        "city": "Novi Sad",
+        "country": "Serbia"
+      },
+      "jakarta": {
+        "city": "Jakarta",
+        "country": "Indonesia"
+      },
+      "neuchantel": {
+        "city": "Neuchâtel",
+        "country": "Svizzera"
+      }
+    }
+  },
+  "portfolio": {
+    "title": {
+      "first-line": "Clienti",
+      "second-line": "Premium"
+    }
+  },
+  "configuratorCallout": {
+    "subtitle": "Il Nostro Fiore all'Occhiello",
+    "title": "Configuratore",
+    "description": "Rafforza la tua presenza digitale con un configuratore che cattura l’arte e la raffinatezza delle più iconiche creazioni orologiere. Sperimenta un’integrazione fluida, un realismo 3D eccezionale e infinite possibilità di personalizzazione—tutto in tempo reale.",
+    "button-text": "Scopri di Più"
+  },
+  "technologies": {
+    "title": {
+      "first-line": "Next-Gen",
+      "second-line": {
+        "first-word": "Technology",
+        "second-word": "Solutions",
+        "third-word": "System",
+        "fourth-word": "Innovation"
+      }
+    }
+  },
+  "contact": {
+    "button-text": "Saluta"
+  }
+}

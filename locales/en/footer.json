@@ -1,0 +1,59 @@
+{
+  "sections": {
+    "legal": "Legal",
+    "support": "Support",
+    "company": "Company"
+  },
+  "links": {
+    "privacyPolicy": "Privacy Policy",
+    "dataProtection": "Data Protection",
+    "contractualTerms": "Contractual Terms",
+    "customerSupport": "Customer Support",
+    "consultingServices": "Consulting Services",
+    "aboutUs": "About Us",
+    "contact": "Contact"
+  },
+  "content": {
+    "privacyPolicy": [
+      "At b/ackcode SA, we prioritize the protection of your personal information. This privacy policy outlines how we collect, use, and safeguard your data when you engage with our services. We collect essential personal information including your name, email address, and business contact details solely for the purpose of providing and improving our software services. Additionally, we automatically collect technical data such as IP addresses, browser types, and access timestamps to ensure service functionality and security.",
+      "All data is stored on secure servers located in Switzerland, adhering to the Swiss Federal Act on Data Protection (FADP). We implement robust security measures, including encryption protocols and regular security audits, to protect your information from unauthorized access or disclosure. b/ackcode SA does not share your personal data with third parties without your explicit consent, unless required by law.",
+      "You maintain specific rights regarding your personal data, including the right to access, correct, or request deletion of your information. You may also request a copy of your data in a portable format. For any data-related inquiries or requests, please contact our data protection officer. We retain your data only for as long as necessary to fulfill our services and comply with legal obligations, typically archiving project data for 10 years as per Swiss regulations."
+    ],
+    "dataProtection": [
+      "b/ackcode SA, takes full responsibility for data protection compliance. Our data processing activities follow strict principles of lawfulness, transparency, and purpose limitation. We process personal data only to the extent necessary for providing our software development and consulting services, ensuring data minimization and storage limitation principles are consistently maintained.",
+      "We implement comprehensive technical and organizational measures to ensure data security. These include SSL/TLS encryption for data transmission, robust firewall protection, regular data backups, and strict access controls. Our employees undergo regular data protection training and are bound by confidentiality obligations. Data processing primarily occurs within Switzerland, with any transfers to the EU/EEA conducted under appropriate safeguards. b/ackcode SA does not transfer personal data to countries lacking adequate data protection standards."
+    ],
+    "contractualTerms": [
+      "These General Terms and Conditions govern all services provided by b/ackcode SA. Our services encompass custom software development, maintenance and support, consulting services, and project management. All prices are quoted in Swiss Francs (CHF) and are subject to change unless specifically agreed upon in writing. Payment terms require settlement within 30 days of invoice date, with late payments incurring interest at 5% per annum.",
+      "Intellectual property rights for custom-developed software transfer to the client upon full payment, while pre-existing intellectual property remains with b/ackcode SA. Third-party software licenses are managed separately and subject to their specific terms. We provide a 12-month warranty for defects in our delivered software solutions, with our liability limited to the total contract value except where prohibited by law. b/ackcode SA maintains professional liability insurance to cover potential claims.",
+      "All client information and project details are treated with strict confidentiality. Both parties agree to protect trade secrets and confidential information during and after the contract period. Our services are exclusively governed by Swiss law. Alternative dispute resolution through arbitration may be arranged by mutual agreement.",
+      "Our commitment to quality and professionalism extends to every aspect of our service delivery. We maintain clear communication channels and provide regular project updates to ensure transparency and client satisfaction. Any modifications to these terms must be agreed upon in writing by both parties."
+    ]
+  },
+  "contact": {
+    "inquiries": {
+      "email": "inquiries@blackcode.ch",
+      "description": "For general questions and information about our services and company."
+    },
+    "sales": {
+      "email": "sales@blackcode.ch",
+      "description": "Reach our sales team for quotes, pricing details, and business opportunities."
+    },
+    "contact": {
+      "email": "contact@blackcode.ch",
+      "description": "For business partnerships, media requests, and business correspondence."
+    },
+    "hello": {
+      "email": "hello@blackcode.ch",
+      "description": "Drop us a friendly message or get in touch about potential collaborations."
+    },
+    "info": {
+      "email": "info@blackcode.ch",
+      "description": "For company information, documentation requests, and general inquiries."
+    },
+    "support": {
+      "email": "support@blackcode.ch",
+      "description": "Technical assistance and customer support for our products and services."
+    }
+  }
+}

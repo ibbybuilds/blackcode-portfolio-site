@@ -1,0 +1,76 @@
+{
+  "hero": {},
+  "about": {
+    "title": {
+      "first-line": "Feine",
+      "second-line": "Schweizer",
+      "third-line": "Digital",
+      "fourth-line": "Agentur"
+    },
+    "description": {
+      "desktop": {
+        "first-paragraph": "Wir entwickeln maßgeschneiderte Software, die die Essenz Ihrer Marke verkörpert. Unser Expertenteam verbindet modernste Technologie mit raffiniertem Design und schafft digitale Erlebnisse, die Ihre anspruchsvolle Kundschaft fesseln.",
+        "second-paragraph": "Heben Sie Ihre Marke mit blackcodes innovativen Lösungen auf die nächste Stufe. Wir verstehen Luxus, setzen auf Exzellenz, präzise Handwerkskunst und intuitive Benutzeroberflächen.",
+        "third-paragraph": "Von der Schweiz in die Welt - wir entwickeln Software für die prestigeträchtigsten Marken. Werden Sie unser Partner und betreten Sie ein Universum, in dem Luxus auf digitale Innovation trifft und das Potenzial Ihrer Marke grenzenlos ist."
+      },
+      "mobile": {
+        "first-paragraph": "Wir entwickeln maßgeschneiderte Software, die die Essenz Ihrer Marke verkörpert. Unser Expertenteam verbindet modernste Technologie mit raffiniertem Design und schafft digitale Erlebnisse, die Ihre anspruchsvolle Kundschaft fesseln.",
+        "second-paragraph": "Von der Schweiz in die Welt - wir entwickeln Software für die prestigeträchtigsten Marken. Werden Sie unser Partner und betreten Sie ein Universum, in dem Luxus auf digitale Innovation trifft und das Potenzial Ihrer Marke grenzenlos ist."
+      }
+    }
+  },
+  "location": {
+    "title": {
+      "first-line": "Globale",
+      "second-line": "Präsenz"
+    },
+    "locations": {
+      "renens": {
+        "city": "Renens",
+        "country": "Schweiz"
+      },
+      "dhaka": {
+        "city": "Dhaka",
+        "country": "Bangladesch"
+      },
+      "noviSad": {
+        "city": "Novi Sad",
+        "country": "Serbien"
+      },
+      "jakarta": {
+        "city": "Jakarta",
+        "country": "Indonesien"
+      },
+      "neuchantel": {
+        "city": "Neuchantel",
+        "country": "Schweiz"
+      }
+    }
+  },
+  "portfolio": {
+    "title": {
+      "first-line": "Premium",
+      "second-line": "Kunden"
+    }
+  },
+  "configuratorCallout": {
+    "subtitle": "Unser Flaggschiff",
+    "title": "Konfigurator",
+    "description": "Steigern Sie Ihre digitale Präsenz mit einem Konfigurator, der die Kunstfertigkeit und den erlesenen Charakter der weltweit bekanntesten Uhren widerspiegelt. Erleben Sie nahtlose Integration, lebensechte 3D-Darstellungen und unbegrenzte Anpassungsmöglichkeiten—alles in Echtzeit.",
+    "button-text": "Mehr Erfahren"
+  },
+  "technologies": {
+    "title": {
+      "first-line": "Next-Gen",
+      "second-line": {
+        "first-word": "Technology",
+        "second-word": "Solutions",
+        "third-word": "System",
+        "fourth-word": "Innovation"
+      }
+    }
+  },
+  "contact": {
+    "button-text": "Sag Hallo"
+  }
+}
